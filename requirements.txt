@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+python-dotenv
+requests
+pymysql
+alembic      # optional if you use migrations
+python-multipart
